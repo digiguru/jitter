@@ -38,7 +38,7 @@ jobs:
             core.setFailed(`Timed out waiting for ${gateName} to complete successfully for ${sha}`);
       - name: Audit production with Lighthouse
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: https://jitter-rho.vercel.app/
           uploadArtifacts: true
